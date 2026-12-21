@@ -37,9 +37,9 @@ function App() {
       <Orbit className="orbit-two" duration={25} delay={-5} />
 
       <motion.header className="topbar" {...enter(0)}>
-        <a className="brand" href="#inicio" aria-label="Kingof, início">
+        <a className="brand" href="#inicio" aria-label="zclking, home">
           <Crown size={18} fill="currentColor" strokeWidth={1.8} />
-          <span>kingof</span><b>.</b>
+          <span>zclking</span><b>.</b>
         </a>
           <span className="edition"><i /> priority access</span>
       </motion.header>
@@ -70,7 +70,7 @@ function App() {
 
       <motion.footer className="footer" initial={reduceMotion ? false : { opacity: 0 }} animate={{ opacity: 1 }} transition={{ duration: 0.7, delay: 0.72 }}>
         <span>designed for steady growth</span>
-        <span>© {new Date().getFullYear()} kingof.</span>
+        <span>© {new Date().getFullYear()} zclking.</span>
       </motion.footer>
     </main>
   )
