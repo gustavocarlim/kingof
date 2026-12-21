@@ -1,0 +1,13 @@
+# Dependencies are installed by Vercel on Linux during each build.
+node_modules/
+
+# Vite production output is generated during the build.
+dist/
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
+.vscode/
