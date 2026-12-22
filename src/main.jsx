@@ -37,14 +37,14 @@ function App() {
       <Orbit className="orbit-two" duration={25} delay={-5} />
 
       <motion.header className="topbar" {...enter(0)}>
-        <a className="brand" href="#inicio" aria-label="zclking, home">
+        <div className="brand" aria-label="zclking">
           <Crown size={18} fill="currentColor" strokeWidth={1.8} />
           <span>zclking</span><b>.</b>
-        </a>
+        </div>
           <span className="edition"><i /> priority access</span>
       </motion.header>
 
-      <section id="inicio" className="hero" aria-labelledby="headline">
+      <section className="hero" aria-labelledby="headline">
         <motion.div className="kicker" {...enter(0.12)}>
           <Zap size={14} fill="currentColor" strokeWidth={2.4} />
           <span>your presence, on another level</span>
